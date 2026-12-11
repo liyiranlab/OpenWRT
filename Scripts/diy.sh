@@ -601,11 +601,11 @@ if [[ $WRT_CONFIG == "IPQ807X"* ]]; then
     "CONFIG_PACKAGE_sqm-scripts-nss=y"
     "CONFIG_PACKAGE_luci-app-sqm=y"
 	"CONFIG_NSS_FIRMWARE_VERSION_12_5=y"
-	"# CONFIG_NSS_FIRMWARE_VERSION_11_4 is not set"
-	"# CONFIG_PACKAGE_zram-swap is not set"
-	"# CONFIG_PACKAGE_kmod-lib-lz4 is not set"
-	"# CONFIG_KERNEL_ZRAM_BACKEND_LZ4 is not set"
-	"# CONFIG_KERNEL_ZRAM_DEF_COMP_LZ4 is not set"
+	"CONFIG_NSS_FIRMWARE_VERSION_11_4 is not set"
+	"CONFIG_PACKAGE_zram-swap=n"
+	"CONFIG_PACKAGE_kmod-lib-lz4=n"
+	"CONFIG_KERNEL_ZRAM_BACKEND_LZ4=n"
+	"CONFIG_KERNEL_ZRAM_DEF_COMP_LZ4=n"
   )
 else
   echo. "非 IPQ 平台，跳过 SQM 配置"
