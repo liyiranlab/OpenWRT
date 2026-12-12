@@ -598,10 +598,10 @@ done
 if [[ $WRT_CONFIG == "IPQ807X"* ]]; then
   #echo. "检测到 IPQ 平台，切换NSS"
   provided_config_lines+=(
-    "CONFIG_PACKAGE_sqm-scripts-nss=y"
-    "CONFIG_PACKAGE_luci-app-sqm=y"
-	"CONFIG_NSS_FIRMWARE_VERSION_12_5=y"
-	"# CONFIG_NSS_FIRMWARE_VERSION_11_4 is not set"
+#    "CONFIG_PACKAGE_sqm-scripts-nss=y"
+#    "CONFIG_PACKAGE_luci-app-sqm=y"
+#	"CONFIG_NSS_FIRMWARE_VERSION_12_5=y"
+#	"# CONFIG_NSS_FIRMWARE_VERSION_11_4 is not set"
 #	"CONFIG_PACKAGE_zram-swap=n"
 #	"CONFIG_PACKAGE_kmod-lib-lz4=n"
 #	"CONFIG_KERNEL_ZRAM_BACKEND_LZ4=n"
