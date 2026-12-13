@@ -196,6 +196,8 @@ provided_config_lines=(
 	"CONFIG_PACKAGE_luci-app-natmapt=y"
 "CONFIG_PACKAGE_luci-app-sing=n"
 "CONFIG_PACKAGE_luci-app-meta=n"
+"CONFIG_PACKAGE_mihomo-meta=n"
+"# CONFIG_PACKAGE_mihomo-meta is not set"
 	#"CONFIG_PACKAGE_luci-app-argon-config=n"
  	#"CONFIG_PACKAGE_luci-i18n-argon-config-zh-cn=n"
 	#"CONFIG_PACKAGE_luci-theme-argon=n"
